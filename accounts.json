@@ -1,0 +1,20 @@
+{
+  "admin": {
+    "password": "qwerty",
+    "days": 365,
+    "created": "2025-08-29",
+    "active": true
+  },
+  "friend": {
+    "password": "1234",
+    "days": 30,
+    "created": "2025-08-29",
+    "active": true
+  },
+  "dylan": {
+    "password": "123",
+    "days": 30,
+    "created": "2025-08-21",
+    "active": true
+  }
+}
